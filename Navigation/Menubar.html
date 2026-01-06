@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        :root {
+            --extralargefont: 40px;
+            --largefont: 32px;
+            --mediumfont: 24px;
+            --smallfont: 18px;
+            --extrasmallfont: 8px;
+        }
+
+        :root {
+            --primary-color: rgb(255, 255, 255);
+            --secondary-color: rgb(2, 150, 255);
+            --hover-bg-color: black;
+            --hover-text-color: gray;
+
+        }
+
+        .navbar {
+            padding-left: 32px;
+            padding-right: 32px;
+            background: var(--secondary-color);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .logo {
+            cursor: pointer;
+            color: var(--primary-color);
+            font-size: var(--mediumfont);
+        }
+
+        .navbar .menubar {
+            list-style: none;
+        }
+
+        .navbar .nav-item {
+            float: left;
+            /* margin-top: 16px; */
+            padding: 16px 16px;
+             position: relative;
+        }
+
+        .navbar .nav-item a {
+            color: var(--primary-color);
+            text-decoration: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            font-size: var(--smallfont);
+        }
+
+        .navbar .nav-item:hover {
+            color: gray;
+            background-color: black;
+        }
+
+        .dropdown {
+            list-style: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: var(--secondary-color);
+            min-width: 160px;
+            display: none;
+            flex-direction: column;
+            z-index: 1000;
+        }
+
+       .dropdown-item a {
+      padding: 12px 20px;
+      display: block;
+      color: var(--primary-color);
+      text-decoration: none;
+      font-size: var(--smallfont);
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .dropdown-item a:hover {
+      background-color: var(--hover-bg-color);
+      color: var(--hover-text-color);
+    }
+
+    /* Show dropdown on hover */
+    .nav-item:hover .dropdown {
+      display: flex;
+    }
+    </style>
+    <title>Navigation Bar</title>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <h2>Navigation</h2>
+            </div>
+            <ul class="menubar">
+                <li class="nav-item"><a href="#">Home</a>
+                    <ul class="dropdown">
+                        <li class="dropdown-item"><a href="#">Contact</a></li>
+                        <li class="dropdown-item"><a href="#">Contact</a></li>
+                        <li class="dropdown-item"><a href="#">Contact</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="#">Home</a></li>
+                <li class="nav-item"><a href="#">Home</a></li>
+                <li class="nav-item"><a href="#">Home</a></li>
+                <li class="nav-item"><a href="#">Home</a></li>
+                <li class="nav-item"><a href="#">Home</a></li>
+            </ul>
+        </div>
+    </header>
+</body>
+
+</html>

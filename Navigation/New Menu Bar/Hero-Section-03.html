@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{ margin:0; }
+
+.hero{
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&w=1500') no-repeat center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+  position:relative;
+}
+
+/* dim overlay */
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+}
+
+.hero-content{
+  position:relative;
+  max-width:700px;
+}
+
+.hero-content h1{
+  font-size:60px;
+  margin:0;
+}
+
+.hero-content p{
+  margin:20px 0;
+  font-size:20px;
+  line-height:1.6;
+}
+
+.btn{
+  background:#ffce3e;
+  color:#222;
+  padding:14px 32px;
+  font-size:18px;
+  border-radius:50px;
+  border:none;
+  cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>Build Modern UI with HTML & CSS</h1>
+    <p>Create responsive hero banners, landing pages & more using simple code.</p>
+    <button class="btn">Explore Now</button>
+  </div>
+</div>
+
+</body>
+</html>

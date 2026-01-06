@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            margin: 0;
+            font-family: Poppins, sans-serif;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px;
+            background: #f8f8ff;
+        }
+
+        .hero-text {
+            max-width: 45%;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin: 0;
+            color: #222;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin: 20px 0;
+            color: #555;
+        }
+
+        .hero img {
+            width: 45%;
+            border-radius: 10px;
+        }
+
+        .btn {
+            background: #4b6bff;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* responsive */
+        @media(max-width:900px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 60px 30px;
+            }
+
+            .hero img {
+                width: 80%;
+                margin-top: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Grow Your Skills with Practice</h1>
+            <p>Practice HTML & CSS to improve layout structure, styling, and responsiveness.</p>
+            <button class="btn">Start Learning</button>
+        </div>
+
+        <img src="image-500x350.jpg" alt="Hero Image">
+    </section>
+
+</body>
+
+</html>
